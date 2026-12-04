@@ -16,7 +16,7 @@ const en = {
     armorTrimsPageDescription:
         "Complete your Minecraft armor trim collection with an interactive checklist. Mark each template you find and track progress.",
     aboutPageDescription:
-        "Learn about Minecraft Checklist Challenge, its goals, supported game version, and how to share feedback with the developer.",
+        "Learn about cheeklist.fun, its goals, supported game version, and how to share feedback with the developer.",
     changelogPageDescription:
         "Follow cheeklist.fun updates: new Minecraft challenges, collection additions, bug fixes, and improvements to the checklist.",
     privacyPageDescription:
@@ -45,7 +45,7 @@ const en = {
         "Progress could not be loaded or saved. Changes on this page will not be saved. Existing saved data has not been overwritten.",
     aboutQuestion: "What is this website?",
     aboutIntro:
-        "Minecraft Checklist Challenge is a non-commercial open-source project created for Minecraft players who felt that the challenges provided by the game itself were not enough.",
+        "cheeklist.fun is a non-commercial open-source project created for Minecraft players who felt that the challenges provided by the game itself were not enough.",
     aboutMotivation:
         "Minecraft is a sandbox game, and although it has an informal end goal, many players want clearer and more structured objectives. By completing these objectives, you will see the game from a different perspective and experience a much wider range of game mechanics.",
     aboutPurpose:
@@ -107,7 +107,7 @@ export const messages = {
         armorTrimsPageDescription:
             "Соберите все кузнечные шаблоны для отделки брони в Minecraft. Отмечайте найденные предметы в списке и отслеживайте свой прогресс.",
         aboutPageDescription:
-            "Узнайте о проекте Minecraft Checklist Challenge, его целях и поддерживаемой версии игры. Найдите контакты для обратной связи.",
+            "Узнайте о проекте cheeklist.fun, его целях и поддерживаемой версии игры. Найдите контакты для обратной связи.",
         changelogPageDescription:
             "Следите за обновлениями cheeklist.fun: новые задания Minecraft, пополнение коллекций, исправления ошибок и улучшения чеклиста.",
         privacyPageDescription:
@@ -135,7 +135,7 @@ export const messages = {
             "Не удалось загрузить или сохранить прогресс. Изменения на этой странице не сохранятся. Прежние сохранённые данные не перезаписаны.",
         aboutQuestion: "Что это за сайт?",
         aboutIntro:
-            "Minecraft Checklist Challenge — некоммерческий проект, созданный для игроков Minecraft, которым оказалось мало задач, которые игра ставит перед ними.",
+            "cheeklist.fun — некоммерческий проект, созданный для игроков Minecraft, которым оказалось мало задач, которые игра ставит перед ними.",
         aboutMotivation:
             "Minecraft — игра-песочница и, пусть в игре и есть условная цель, хочется более четких и струтурированных задач. Выполнив такие задачи, Вы увидите игру под другим ракурсом, попробуете гораздо больше различных игровых механик.",
         aboutPurpose:
