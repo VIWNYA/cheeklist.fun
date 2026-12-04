@@ -13,7 +13,7 @@ complete collections, and track your progress.
 - English and Russian languages.
 - Progress saved in your browser. No account needed.
 
-**[Start your adventure →](https://cheeklist.fun)**
+**[Start your adventure](https://cheeklist.fun)**
 
 ---
 
