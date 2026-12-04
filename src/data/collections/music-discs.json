@@ -1,0 +1,200 @@
+[
+    {
+        "id": "1",
+        "name": "13",
+        "hint": {
+            "en": "Can be found in chest in Monster Room (19.4% chance), Ancient City (16.1% chance), Woodland Mansion (21.8% chance). Creeper can randomly drop this disc when killed by Skeleton or Stray",
+            "ru": "Можно найти в сундуке в Сокровищнице (шанс 19.4%), Древнем Городе (шанс 16.1%), Лесном Особняке (шанс 21.8%). Случайным образом может выпасть после смерти Крипера, убитого Скелетом или Зимогором"
+        },
+        "imageUrl": "/images/music-discs/13.webp"
+    },
+    {
+        "id": "2",
+        "name": "Cat",
+        "hint": {
+            "en": "Can be found in chest in Monster Room (19.4% chance), Ancient City (16.1% chance), Woodland Mansion (21.8% chance). Creeper can randomly drop this disc when killed by Skeleton or Stray",
+            "ru": "Можно найти в сундуке в Сокровищнице (шанс 19.4%), Древнем Городе (шанс 16.1%), Лесном Особняке (шанс 21.8%). Случайным образом может выпасть после смерти Крипера, убитого Скелетом или Зимогором"
+        },
+        "imageUrl": "/images/music-discs/cat.webp"
+    },
+    {
+        "id": "3",
+        "name": "Blocks",
+        "hint": {
+            "en": "Can be found in chest in Monster Room (2.8% chance), Ancient City (8.4% chance), Stronghold (2.5% chance). Creeper can randomly drop this disc when killed by Skeleton or Stray",
+            "ru": "Можно найти в сундуке в Сокровищнице (шанс 2.8%), Древнем Городе (шанс 8.4%), Крепости Края (шанс 2.5%). Случайным образом может выпасть после смерти Крипера, убитого Скелетом или Зимогором"
+        },
+        "imageUrl": "/images/music-discs/blocks.webp"
+    },
+    {
+        "id": "4",
+        "name": "Chirp",
+        "hint": {
+            "en": "Creeper can randomly drop this disc when killed by Skeleton or Stray",
+            "ru": "Случайным образом может выпасть после смерти Крипера, убитого Скелетом или Зимогором"
+        },
+        "imageUrl": "/images/music-discs/chirp.webp"
+    },
+    {
+        "id": "5",
+        "name": "Far",
+        "hint": {
+            "en": "Creeper can randomly drop this disc when killed by Skeleton or Stray",
+            "ru": "Случайным образом может выпасть после смерти Крипера, убитого Скелетом или Зимогором"
+        },
+        "imageUrl": "/images/music-discs/far.webp"
+    },
+    {
+        "id": "6",
+        "name": "Mall",
+        "hint": {
+            "en": "Creeper can randomly drop this disc when killed by Skeleton or Stray",
+            "ru": "Случайным образом может выпасть после смерти Крипера, убитого Скелетом или Зимогором"
+        },
+        "imageUrl": "/images/music-discs/mall.webp"
+    },
+    {
+        "id": "7",
+        "name": "Mellohi",
+        "hint": {
+            "en": "Creeper can randomly drop this disc when killed by Skeleton or Stray",
+            "ru": "Случайным образом может выпасть после смерти Крипера, убитого Скелетом или Зимогором"
+        },
+        "imageUrl": "/images/music-discs/mellohi.webp"
+    },
+    {
+        "id": "8",
+        "name": "Stal",
+        "hint": {
+            "en": "Creeper can randomly drop this disc when killed by Skeleton or Stray",
+            "ru": "Случайным образом может выпасть после смерти Крипера, убитого Скелетом или Зимогором"
+        },
+        "imageUrl": "/images/music-discs/stal.webp"
+    },
+    {
+        "id": "9",
+        "name": "Strad",
+        "hint": {
+            "en": "Creeper can randomly drop this disc when killed by Skeleton or Stray",
+            "ru": "Случайным образом может выпасть после смерти Крипера, убитого Скелетом или Зимогором"
+        },
+        "imageUrl": "/images/music-discs/strad.webp"
+    },
+    {
+        "id": "10",
+        "name": "Ward",
+        "hint": {
+            "en": "Creeper can randomly drop this disc when killed by Skeleton or Stray",
+            "ru": "Случайным образом может выпасть после смерти Крипера, убитого Скелетом или Зимогором"
+        },
+        "imageUrl": "/images/music-discs/ward.webp"
+    },
+    {
+        "id": "11",
+        "name": "11",
+        "hint": {
+            "en": "Creeper can randomly drop this disc when killed by Skeleton or Stray",
+            "ru": "Случайным образом может выпасть после смерти Крипера, убитого Скелетом или Зимогором"
+        },
+        "imageUrl": "/images/music-discs/11.webp"
+    },
+    {
+        "id": "12",
+        "name": "Wait",
+        "hint": {
+            "en": "Creeper can randomly drop this disc when killed by Skeleton or Stray",
+            "ru": "Случайным образом может выпасть после смерти Крипера, убитого Скелетом или Зимогором"
+        },
+        "imageUrl": "/images/music-discs/wait.webp"
+    },
+    {
+        "id": "13",
+        "name": "Pigstep",
+        "hint": {
+            "en": "Can be found in chest in Bastion (5.6% chance)",
+            "ru": "Можно найти в сундуке в Бастионе (шанс 5.6%)"
+        },
+        "imageUrl": "/images/music-discs/pigstep.webp"
+    },
+    {
+        "id": "14",
+        "name": "Otherside",
+        "hint": {
+            "en": "Can be found in chest in Monster Room (2.8% chance), Ancient City (8.4% chance), Stronghold (2.5% chance)",
+            "ru": "Можно найти в сундуке в Сокровищнице (шанс 2.8%), Древнем Городе (шанс 8.4%), Крепости Края (шанс 2.5%)"
+        },
+        "imageUrl": "/images/music-discs/otherside.webp"
+    },
+    {
+        "id": "15",
+        "name": "Creator",
+        "hint": {
+            "en": "Can be obtained from Ominous Vault in Trial Chambers with 7.5% chance",
+            "ru": "Можно получить из Зловещего Хранилища в Камерах Испытаний (Trial Chambers) с шансом 7.5%"
+        },
+        "imageUrl": "/images/music-discs/creator.webp"
+    },
+    {
+        "id": "16",
+        "name": "Creator (Music Box)",
+        "hint": {
+            "en": "Can be found in Decorated Pots in Trial Chambers with 1.4% chance",
+            "ru": "Можно найти в Узорчатых Вазах в Камерах Испытаний (Trial Chambers) с шансом 1.4%"
+        },
+        "imageUrl": "/images/music-discs/creator-mb.webp"
+    },
+    {
+        "id": "17",
+        "name": "5",
+        "hint": {
+            "en": "Can be crafted from 9 fragments that can be found in chest in Ancient City (29.8% chance)",
+            "ru": "Можно скрафтить из 9 фрагментов, которые можно найти в сундуке в Древнем Городе (шанс 29.8%)"
+        },
+        "imageUrl": "/images/music-discs/5.webp"
+    },
+    {
+        "id": "18",
+        "name": "Relic",
+        "hint": {
+            "en": "Can be found in Trail Ruins by using brush on suspicious gravel with 8.3% chance",
+            "ru": "Можно найти в Руинах Троп (Trail Ruins), использовав кисть на подозрительном гравии с шансом 8.3%"
+        },
+        "imageUrl": "/images/music-discs/relic.webp"
+    },
+    {
+        "id": "19",
+        "name": "Precipice",
+        "hint": {
+            "en": "Can be obtained from Vault in Trial Chambers with 4.2% chance",
+            "ru": "Можно получить из Хранилища в Камерах Испытаний (Trial Chambers) с шансом 4.2%"
+        },
+        "imageUrl": "/images/music-discs/precipice.webp"
+    },
+    {
+        "id": "20",
+        "name": "Tears",
+        "hint": {
+            "en": "Can be dropped by Ghast upon death by a player deflected fire charge (100% chance)",
+            "ru": "С шансом 100% выпадает после смерти Гаста, убитого отражённым огненным шаром"
+        },
+        "imageUrl": "/images/music-discs/tears.webp"
+    },
+    {
+        "id": "21",
+        "name": "Lava Chicken",
+        "hint": {
+            "en": "Can be dropped by Chicken Jockey upon death (100% chance). Note: Killing the chicken before attacking the baby zombie doesn't drop the disc",
+            "ru": "С шансом 100% выпадает после смерти Зомби-наездника. Замечание: Пластинка не выпадет, если убить курицу до смерти Зомби-наездника"
+        },
+        "imageUrl": "/images/music-discs/lava-chicken.webp"
+    },
+    {
+        "id": "22",
+        "name": "Bounce",
+        "hint": {
+            "en": "Can be found in minecart with chests in mineshafts which are in sulfur caves",
+            "ru": "Можно найти в заброшенной шахте, сгенерированной в серных пещерах"
+        },
+        "imageUrl": "/images/music-discs/bounce.webp"
+    }
+]

@@ -1,0 +1,24 @@
+[
+    {
+        "id": "1",
+        "title": {
+            "en": "Version 1.0.0 (release)",
+            "ru": "Версия 1.0.0 (релиз)"
+        },
+        "date": "2026-12-02",
+        "features": {
+            "en": [
+                "Four challenge difficulties (Easy, Normal, Hard, Insanity)",
+                "Two items collections",
+                "Multi-language support (English, Russian). Note: Additional languages will be added in future versions",
+                "Dark and light themes"
+            ],
+            "ru": [
+                "Четыре уровня сложности заданий (Легко, Нормально, Сложно, Безумие)",
+                "Две коллекции предметов",
+                "Поддержка нескольких языков (Английский, Русский). Примечание: Дополнительные языки будут добавлены в будущих версиях",
+                "Темная и светлая тема"
+            ]
+        }
+    }
+]

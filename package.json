@@ -1,0 +1,28 @@
+{
+    "name": "minecraft-checklist",
+    "type": "module",
+    "version": "0.0.1",
+    "scripts": {
+        "dev": "astro dev",
+        "build": "astro check && astro build",
+        "preview": "astro preview",
+        "astro": "astro",
+        "check": "astro check"
+    },
+    "dependencies": {
+        "@astrojs/check": "^0.9.12",
+        "@astrojs/preact": "^6.1.6",
+        "@astrojs/sitemap": "^3.7.7",
+        "astro": "^7.4.13",
+        "preact": "^11.2.0",
+        "sass": "^1.108.2",
+        "typescript": "^6.0.3"
+    },
+    "devDependencies": {
+        "prettier": "3.10.1",
+        "prettier-plugin-astro": "1.1.2"
+    },
+    "allowScripts": {
+        "@parcel/watcher@2.6.0": true
+    }
+}

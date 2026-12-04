@@ -1,0 +1,149 @@
+---
+import { getRelativeLocaleUrl } from "astro:i18n";
+import MetaLayout from "@/layouts/MetaLayout.astro";
+import { difficulties } from "@/lib/categories";
+import { t } from "@/i18n/translate";
+import DifficultyTab from "@/components/DifficultyTab.astro";
+import { ThemeSwitch } from "@/components/preact/ThemeSwitch";
+import { LanguageSwitch } from "@/components/preact/LanguageSwitch";
+import { Modal } from "@/components/preact/Modal";
+import "@/styles/reset.css";
+import "@/styles/global.css";
+
+import type { Lang } from "@/lib/types";
+type Props = { lang: Lang };
+const { lang } = Astro.props;
+---
+
+<MetaLayout
+    lang={lang}
+    title="cheeklist.fun"
+    description={t(lang, "homePageDescription")}
+>
+    <Modal buttonText={t(lang, "understand")} client:load>
+        <p class="modal-title">{t(lang, "welcome")}</p>
+        <div>
+            <p class="modal-text modal-intro">{t(lang, "intro-1")}</p>
+            <p class="modal-text modal-intro">{t(lang, "intro-2")}</p>
+            <p class="modal-text modal-intro">{t(lang, "intro-3")}</p>
+            <p class="modal-text modal-intro">{t(lang, "intro-4")}</p>
+        </div>
+        <p class="modal-text">
+            {t(lang, "privacyNotice")}{" "}
+            <a class="link" href={getRelativeLocaleUrl(lang, "privacy-policy")}>
+                {t(lang, "privacyLink")}
+            </a>
+            .
+        </p>
+        <p class="modal-text">{t(lang, "goodLuck")}</p>
+    </Modal>
+    <main>
+        <div class="container">
+            <h1 class="title">Minecraft Checklist Challenge</h1>
+            <p class="description">{t(lang, "chooseDifficulty")}</p>
+            <div class="menu">
+                <ThemeSwitch client:load />
+                <LanguageSwitch client:load />
+            </div>
+            <div class="diff-container">
+                {difficulties.map((category) => (
+                    <DifficultyTab
+                        href={getRelativeLocaleUrl(lang, category.id)}
+                        title={t(lang, category.titleKey)}
+                        description={t(lang, category.descriptionKey)}
+                        borderColor={category.color}
+                    />
+                ))}
+            </div>
+        </div>
+    </main>
+</MetaLayout>
+
+<style lang="scss">
+    .modal-title {
+        font-size: 26px;
+        margin-bottom: 20px;
+    }
+
+    .modal-text {
+        font-size: 16px;
+        line-height: 1.2;
+        margin-bottom: 20px;
+    }
+
+    .modal-intro:not(:last-child) {
+        margin-bottom: 6px;
+    }
+
+    .link {
+        color: var(--link-color);
+    }
+
+    .container {
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        padding: 24px;
+    }
+
+    .title {
+        font-size: 30px;
+        font-weight: 700;
+        line-height: 1.2;
+        margin-bottom: 16px;
+        text-align: center;
+    }
+
+    .description {
+        font-size: 18px;
+        line-height: 1.6;
+        color: #737373;
+        margin-bottom: 16px;
+        text-align: center;
+    }
+
+    .menu {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        height: fit-content;
+        margin-bottom: 16px;
+    }
+
+    .diff-container {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        align-items: center;
+        gap: 24px;
+    }
+
+    @media screen and (max-width: 1120px) {
+        .title {
+            font-size: 22px;
+        }
+
+        .description {
+            font-size: 14px;
+            margin-bottom: 18px;
+        }
+
+        .menu {
+            margin-bottom: 18px;
+        }
+
+        .diff-container {
+            gap: 12px;
+        }
+
+        .modal-title {
+            font-size: 24px;
+        }
+
+        .modal-text {
+            font-size: 14px;
+        }
+    }
+</style>

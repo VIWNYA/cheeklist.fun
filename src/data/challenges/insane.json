@@ -1,0 +1,1193 @@
+[
+    {
+        "id": "1",
+        "name": {
+            "en": "Kill 10 of every non-boss monster",
+            "ru": "Убить монстра каждого вида 10 раз (кроме боссов)"
+        },
+        "isHard": false,
+        "subTasks": [
+            {
+                "id": "1-1",
+                "name": {
+                    "en": "Blaze",
+                    "ru": "Ифрит"
+                }
+            },
+            {
+                "id": "1-2",
+                "name": {
+                    "en": "Bogged",
+                    "ru": "Болотник"
+                }
+            },
+            {
+                "id": "1-3",
+                "name": {
+                    "en": "Breeze",
+                    "ru": "Бриз"
+                }
+            },
+            {
+                "id": "1-4",
+                "name": {
+                    "en": "Cave Spider",
+                    "ru": "Пещерный Паук"
+                }
+            },
+            {
+                "id": "1-5",
+                "name": {
+                    "en": "Creaking",
+                    "ru": "Скрипун"
+                }
+            },
+            {
+                "id": "1-6",
+                "name": {
+                    "en": "Creeper",
+                    "ru": "Крипер"
+                }
+            },
+            {
+                "id": "1-7",
+                "name": {
+                    "en": "Drowned",
+                    "ru": "Утопленник"
+                }
+            },
+            {
+                "id": "1-8",
+                "name": {
+                    "en": "Enderman",
+                    "ru": "Эндермен"
+                }
+            },
+            {
+                "id": "1-9",
+                "name": {
+                    "en": "Endermite",
+                    "ru": "Эндермит"
+                }
+            },
+            {
+                "id": "1-10",
+                "name": {
+                    "en": "Evoker",
+                    "ru": "Вызыватель"
+                }
+            },
+            {
+                "id": "1-11",
+                "name": {
+                    "en": "Ghast",
+                    "ru": "Гаст"
+                }
+            },
+            {
+                "id": "1-12",
+                "name": {
+                    "en": "Guardian",
+                    "ru": "Страж"
+                }
+            },
+            {
+                "id": "1-13",
+                "name": {
+                    "en": "Hoglin",
+                    "ru": "Хоглин"
+                }
+            },
+            {
+                "id": "1-14",
+                "name": {
+                    "en": "Husk",
+                    "ru": "Кадавр"
+                }
+            },
+            {
+                "id": "1-15",
+                "name": {
+                    "en": "Magma Cube",
+                    "ru": "Магмовый Куб"
+                }
+            },
+            {
+                "id": "1-16",
+                "name": {
+                    "en": "Phantom",
+                    "ru": "Фантом"
+                }
+            },
+            {
+                "id": "1-17",
+                "name": {
+                    "en": "Piglin",
+                    "ru": "Пиглин"
+                }
+            },
+            {
+                "id": "1-18",
+                "name": {
+                    "en": "Piglin Brute",
+                    "ru": "Брутальный Пиглин"
+                }
+            },
+            {
+                "id": "1-19",
+                "name": {
+                    "en": "Pillager",
+                    "ru": "Разбойник"
+                }
+            },
+            {
+                "id": "1-20",
+                "name": {
+                    "en": "Ravager",
+                    "ru": "Разоритель"
+                }
+            },
+            {
+                "id": "1-21",
+                "name": {
+                    "en": "Shulker",
+                    "ru": "Шалкер"
+                }
+            },
+            {
+                "id": "1-22",
+                "name": {
+                    "en": "Silverfish",
+                    "ru": "Чешуйница"
+                }
+            },
+            {
+                "id": "1-23",
+                "name": {
+                    "en": "Skeleton",
+                    "ru": "Скелет"
+                }
+            },
+            {
+                "id": "1-24",
+                "name": {
+                    "en": "Slime",
+                    "ru": "Слизень"
+                }
+            },
+            {
+                "id": "1-25",
+                "name": {
+                    "en": "Spider",
+                    "ru": "Паук"
+                }
+            },
+            {
+                "id": "1-26",
+                "name": {
+                    "en": "Stray",
+                    "ru": "Зимогор"
+                }
+            },
+            {
+                "id": "1-27",
+                "name": {
+                    "en": "Vex",
+                    "ru": "Вредина"
+                }
+            },
+            {
+                "id": "1-28",
+                "name": {
+                    "en": "Vindicator",
+                    "ru": "Поборник"
+                }
+            },
+            {
+                "id": "1-29",
+                "name": {
+                    "en": "Witch",
+                    "ru": "Ведьма"
+                }
+            },
+            {
+                "id": "1-30",
+                "name": {
+                    "en": "Wither Skeleton",
+                    "ru": "Скелет-Иссушитель"
+                }
+            },
+            {
+                "id": "1-31",
+                "name": {
+                    "en": "Zoglin",
+                    "ru": "Зоглин"
+                }
+            },
+            {
+                "id": "1-32",
+                "name": {
+                    "en": "Zombie",
+                    "ru": "Зомби"
+                }
+            },
+            {
+                "id": "1-33",
+                "name": {
+                    "en": "Zombie Nautilus",
+                    "ru": "Наутилус-Зомби"
+                }
+            },
+            {
+                "id": "1-34",
+                "name": {
+                    "en": "Zombie Villager",
+                    "ru": "Зомби-Житель"
+                }
+            },
+            {
+                "id": "1-35",
+                "name": {
+                    "en": "Zombified Piglin",
+                    "ru": "Зомбифицированный Пиглин"
+                }
+            },
+            {
+                "id": "1-36",
+                "name": {
+                    "en": "Parched",
+                    "ru": "Пустынник"
+                }
+            },
+            {
+                "id": "1-37",
+                "name": {
+                    "en": "Camel Husk",
+                    "ru": "Верблюд-кадавр"
+                }
+            },
+            {
+                "id": "1-38",
+                "name": {
+                    "en": "Skeleton Horse",
+                    "ru": "Лошадь-скелет"
+                }
+            },
+            {
+                "id": "1-39",
+                "name": {
+                    "en": "Zombie Horse",
+                    "ru": "Лошадь-зомби"
+                }
+            },
+            {
+                "id": "1-40",
+                "name": {
+                    "en": "Sulfur Cube",
+                    "ru": "Серный куб"
+                }
+            }
+        ]
+    },
+    {
+        "id": "2",
+        "name": {
+            "en": "Discover every species of animal",
+            "ru": "Встретить все виды животных"
+        },
+        "isHard": false,
+        "subTasks": [
+            {
+                "id": "2-1",
+                "name": {
+                    "en": "Armadillo",
+                    "ru": "Броненосец"
+                }
+            },
+            {
+                "id": "2-2",
+                "name": {
+                    "en": "Axolotl",
+                    "ru": "Аксолотль"
+                }
+            },
+            {
+                "id": "2-3",
+                "name": {
+                    "en": "Bat",
+                    "ru": "Летучая мышь"
+                }
+            },
+            {
+                "id": "2-4",
+                "name": {
+                    "en": "Bee",
+                    "ru": "Пчела"
+                }
+            },
+            {
+                "id": "2-5",
+                "name": {
+                    "en": "Camel",
+                    "ru": "Верблюд"
+                }
+            },
+            {
+                "id": "2-6",
+                "name": {
+                    "en": "Camel Husk",
+                    "ru": "Верблюд-кадавр"
+                }
+            },
+            {
+                "id": "2-7",
+                "name": {
+                    "en": "Cat",
+                    "ru": "Кошка"
+                }
+            },
+            {
+                "id": "2-8",
+                "name": {
+                    "en": "Chicken",
+                    "ru": "Курица"
+                }
+            },
+            {
+                "id": "2-9",
+                "name": {
+                    "en": "Cod",
+                    "ru": "Треска"
+                }
+            },
+            {
+                "id": "2-10",
+                "name": {
+                    "en": "Cow",
+                    "ru": "Корова"
+                }
+            },
+            {
+                "id": "2-11",
+                "name": {
+                    "en": "Donkey",
+                    "ru": "Осёл"
+                }
+            },
+            {
+                "id": "2-12",
+                "name": {
+                    "en": "Fox",
+                    "ru": "Лиса"
+                }
+            },
+            {
+                "id": "2-13",
+                "name": {
+                    "en": "Frog",
+                    "ru": "Лягушка"
+                }
+            },
+            {
+                "id": "2-14",
+                "name": {
+                    "en": "Squid",
+                    "ru": "Спрут"
+                }
+            },
+            {
+                "id": "2-15",
+                "name": {
+                    "en": "Glow Squid",
+                    "ru": "Светящийся спрут"
+                }
+            },
+            {
+                "id": "2-16",
+                "name": {
+                    "en": "Goat",
+                    "ru": "Коза"
+                }
+            },
+            {
+                "id": "2-17",
+                "name": {
+                    "en": "Hoglin",
+                    "ru": "Хоглин"
+                }
+            },
+            {
+                "id": "2-18",
+                "name": {
+                    "en": "Horse",
+                    "ru": "Лошадь"
+                }
+            },
+            {
+                "id": "2-19",
+                "name": {
+                    "en": "Llama",
+                    "ru": "Лама"
+                }
+            },
+            {
+                "id": "2-20",
+                "name": {
+                    "en": "Mooshroom",
+                    "ru": "Грибная Корова"
+                }
+            },
+            {
+                "id": "2-21",
+                "name": {
+                    "en": "Mule",
+                    "ru": "Мул"
+                }
+            },
+            {
+                "id": "2-22",
+                "name": {
+                    "en": "Ocelot",
+                    "ru": "Оцелот"
+                }
+            },
+            {
+                "id": "2-23",
+                "name": {
+                    "en": "Parrot",
+                    "ru": "Попугай"
+                }
+            },
+            {
+                "id": "2-24",
+                "name": {
+                    "en": "Panda",
+                    "ru": "Панда"
+                }
+            },
+            {
+                "id": "2-25",
+                "name": {
+                    "en": "Pig",
+                    "ru": "Свинья"
+                }
+            },
+            {
+                "id": "2-26",
+                "name": {
+                    "en": "Rabbit",
+                    "ru": "Кролик"
+                }
+            },
+            {
+                "id": "2-27",
+                "name": {
+                    "en": "Salmon",
+                    "ru": "Форель"
+                }
+            },
+            {
+                "id": "2-28",
+                "name": {
+                    "en": "Sheep",
+                    "ru": "Овца"
+                }
+            },
+            {
+                "id": "2-29",
+                "name": {
+                    "en": "Sniffer",
+                    "ru": "Нюхач"
+                }
+            },
+            {
+                "id": "2-30",
+                "name": {
+                    "en": "Strider",
+                    "ru": "Страйдер"
+                }
+            },
+            {
+                "id": "2-31",
+                "name": {
+                    "en": "Tadpole",
+                    "ru": "Головастик"
+                }
+            },
+            {
+                "id": "2-32",
+                "name": {
+                    "en": "Tropical Fish",
+                    "ru": "Тропическая рыба"
+                }
+            },
+            {
+                "id": "2-33",
+                "name": {
+                    "en": "Turtle",
+                    "ru": "Черепаха"
+                }
+            },
+            {
+                "id": "2-34",
+                "name": {
+                    "en": "Wolf",
+                    "ru": "Волк"
+                }
+            },
+            {
+                "id": "2-35",
+                "name": {
+                    "en": "Nautilus",
+                    "ru": "Наутилус"
+                }
+            },
+            {
+                "id": "2-36",
+                "name": {
+                    "en": "Polar Bear",
+                    "ru": "Белый медведь"
+                }
+            },
+            {
+                "id": "2-37",
+                "name": {
+                    "en": "Pufferfish",
+                    "ru": "Иглобрюх"
+                }
+            },
+            {
+                "id": "2-38",
+                "name": {
+                    "en": "Trader Llama",
+                    "ru": "Торговая лама"
+                }
+            }
+        ]
+    },
+    {
+        "id": "3",
+        "name": {
+            "en": "Craft a full set of Netherite Armor",
+            "ru": "Скрафтить полный комплект Незеритовой Брони"
+        },
+        "isHard": false
+    },
+    {
+        "id": "4",
+        "name": {
+            "en": "Craft a full set of Netherite Tools",
+            "ru": "Скрафтить полный комплект Незеритовых Инструментов"
+        },
+        "isHard": false
+    },
+    {
+        "id": "5",
+        "name": {
+            "en": "Find and loot the Woodland Mansion",
+            "ru": "Найти и обыскать Лесной Особняк"
+        },
+        "isHard": false
+    },
+    {
+        "id": "6",
+        "name": {
+            "en": "Find and loot the Pillager Outpost",
+            "ru": "Найти и обыскать Аванпост Разбойников"
+        },
+        "isHard": false
+    },
+    {
+        "id": "7",
+        "name": {
+            "en": "Complete a Raid",
+            "ru": "Завершить Рейд"
+        },
+        "isHard": false
+    },
+    {
+        "id": "8",
+        "name": {
+            "en": "Find and loot the Ocean Monument",
+            "ru": "Найти и обыскать Подводную Крепость"
+        },
+        "isHard": false
+    },
+    {
+        "id": "9",
+        "name": {
+            "en": "Find and loot the Bastion",
+            "ru": "Найти и обыскать Бастион"
+        },
+        "isHard": false
+    },
+    {
+        "id": "10",
+        "name": {
+            "en": "Beat the Trial Chambers",
+            "ru": "Пройти Камеры Испытаний (Trial Chambers)"
+        },
+        "isHard": false
+    },
+    {
+        "id": "11",
+        "name": {
+            "en": "Find a Village of every type",
+            "ru": "Найти все виды деревней"
+        },
+        "isHard": false,
+        "subTasks": [
+            {
+                "id": "11-1",
+                "name": {
+                    "en": "Desert Village",
+                    "ru": "Пустынная Деревня"
+                }
+            },
+            {
+                "id": "11-2",
+                "name": {
+                    "en": "Plains Village",
+                    "ru": "Равнинная Деревня"
+                }
+            },
+            {
+                "id": "11-3",
+                "name": {
+                    "en": "Savanna Village",
+                    "ru": "Саванная Деревня"
+                }
+            },
+            {
+                "id": "11-4",
+                "name": {
+                    "en": "Snowy Village",
+                    "ru": "Снежная Деревня"
+                }
+            },
+            {
+                "id": "11-5",
+                "name": {
+                    "en": "Taiga Village",
+                    "ru": "Таёжная Деревня"
+                }
+            }
+        ]
+    },
+    {
+        "id": "12",
+        "name": {
+            "en": "Find at least 3 Treasure Chests from Shipwrecks",
+            "ru": "Найти по меньшей мере 3 Сундука с Сокровищами с Затонувших Кораблей"
+        },
+        "isHard": false
+    },
+    {
+        "id": "13",
+        "name": {
+            "en": "Find / Eat every food source",
+            "ru": "Найти / Попробовать все съестное"
+        },
+        "isHard": false,
+        "subTasks": [
+            {
+                "id": "13-1",
+                "name": {
+                    "en": "Apple",
+                    "ru": "Яблоко"
+                }
+            },
+            {
+                "id": "13-2",
+                "name": {
+                    "en": "Baked Potato",
+                    "ru": "Печёный Картофель"
+                }
+            },
+            {
+                "id": "13-3",
+                "name": {
+                    "en": "Beetroot",
+                    "ru": "Свекла"
+                }
+            },
+            {
+                "id": "13-4",
+                "name": {
+                    "en": "Beetroot Soup",
+                    "ru": "Борщ"
+                }
+            },
+            {
+                "id": "13-5",
+                "name": {
+                    "en": "Bread",
+                    "ru": "Хлеб"
+                }
+            },
+            {
+                "id": "13-6",
+                "name": {
+                    "en": "Carrot",
+                    "ru": "Морковь"
+                }
+            },
+            {
+                "id": "13-7",
+                "name": {
+                    "en": "Chorus Fruit",
+                    "ru": "Плод Хоруса"
+                }
+            },
+            {
+                "id": "13-8",
+                "name": {
+                    "en": "Cooked Chicken",
+                    "ru": "Жареная Курица"
+                }
+            },
+            {
+                "id": "13-9",
+                "name": {
+                    "en": "Cooked Cod",
+                    "ru": "Жареная Треска"
+                }
+            },
+            {
+                "id": "13-10",
+                "name": {
+                    "en": "Cooked Mutton",
+                    "ru": "Жареная Баранина"
+                }
+            },
+            {
+                "id": "13-11",
+                "name": {
+                    "en": "Cooked Porkchop",
+                    "ru": "Жареная Свинина"
+                }
+            },
+            {
+                "id": "13-12",
+                "name": {
+                    "en": "Cooked Rabbit",
+                    "ru": "Жареная Крольчатина"
+                }
+            },
+            {
+                "id": "13-13",
+                "name": {
+                    "en": "Cooked Salmon",
+                    "ru": "Жареный Лосось"
+                }
+            },
+            {
+                "id": "13-14",
+                "name": {
+                    "en": "Cookie",
+                    "ru": "Печенье"
+                }
+            },
+            {
+                "id": "13-15",
+                "name": {
+                    "en": "Dried Kelp",
+                    "ru": "Сушёная Ламинария"
+                }
+            },
+            {
+                "id": "13-16",
+                "name": {
+                    "en": "Enchanted Golden Apple",
+                    "ru": "Зачарованное Золотое Яблоко"
+                }
+            },
+            {
+                "id": "13-17",
+                "name": {
+                    "en": "Glow Berries",
+                    "ru": "Светящиеся Ягоды"
+                }
+            },
+            {
+                "id": "13-18",
+                "name": {
+                    "en": "Golden Apple",
+                    "ru": "Золотое Яблоко"
+                }
+            },
+            {
+                "id": "13-19",
+                "name": {
+                    "en": "Golden Carrot",
+                    "ru": "Золотая Морковь"
+                }
+            },
+            {
+                "id": "13-20",
+                "name": {
+                    "en": "Honey Bottle",
+                    "ru": "Бутылочка Мёда"
+                }
+            },
+            {
+                "id": "13-21",
+                "name": {
+                    "en": "Melon Slice",
+                    "ru": "Ломтик Арбуза"
+                }
+            },
+            {
+                "id": "13-22",
+                "name": {
+                    "en": "Mushroow Stew",
+                    "ru": "Тушёные Грибы"
+                }
+            },
+            {
+                "id": "13-23",
+                "name": {
+                    "en": "Poisonous Potato",
+                    "ru": "Ядовитый Картофель"
+                }
+            },
+            {
+                "id": "13-24",
+                "name": {
+                    "en": "Potato",
+                    "ru": "Картофель"
+                }
+            },
+            {
+                "id": "13-25",
+                "name": {
+                    "en": "Pufferfish",
+                    "ru": "Иглобрюх"
+                }
+            },
+            {
+                "id": "13-26",
+                "name": {
+                    "en": "Pumpkin Pie",
+                    "ru": "Тыквенный Пирог"
+                }
+            },
+            {
+                "id": "13-27",
+                "name": {
+                    "en": "Rabbit Stew",
+                    "ru": "Тушёный Кролик"
+                }
+            },
+            {
+                "id": "13-28",
+                "name": {
+                    "en": "Raw Beef",
+                    "ru": "Сырая Говядина"
+                }
+            },
+            {
+                "id": "13-29",
+                "name": {
+                    "en": "Raw Chicken",
+                    "ru": "Сырая Курятина"
+                }
+            },
+            {
+                "id": "13-30",
+                "name": {
+                    "en": "Raw Cod",
+                    "ru": "Сырая Треска"
+                }
+            },
+            {
+                "id": "13-31",
+                "name": {
+                    "en": "Raw Mutton",
+                    "ru": "Сырая Баранина"
+                }
+            },
+            {
+                "id": "13-32",
+                "name": {
+                    "en": "Raw Porkchop",
+                    "ru": "Сырая Свинина"
+                }
+            },
+            {
+                "id": "13-33",
+                "name": {
+                    "en": "Raw Rabbit",
+                    "ru": "Сырая Крольчатина"
+                }
+            },
+            {
+                "id": "13-34",
+                "name": {
+                    "en": "Raw Salmon",
+                    "ru": "Сырой Лосось"
+                }
+            },
+            {
+                "id": "13-35",
+                "name": {
+                    "en": "Rotten Flesh",
+                    "ru": "Гнилая Плоть"
+                }
+            },
+            {
+                "id": "13-36",
+                "name": {
+                    "en": "Spider Eye",
+                    "ru": "Паучий Глаз"
+                }
+            },
+            {
+                "id": "13-37",
+                "name": {
+                    "en": "Steak",
+                    "ru": "Стейк"
+                }
+            },
+            {
+                "id": "13-38",
+                "name": {
+                    "en": "Suspicious Stew",
+                    "ru": "Подозрительный Суп"
+                }
+            },
+            {
+                "id": "13-39",
+                "name": {
+                    "en": "Sweet Berries",
+                    "ru": "Сладкие Ягоды"
+                }
+            },
+            {
+                "id": "13-40",
+                "name": {
+                    "en": "Tropical Fish",
+                    "ru": "Тропическая Рыба"
+                }
+            }
+        ]
+    },
+    {
+        "id": "14",
+        "name": {
+            "en": "Mine every Ore",
+            "ru": "Добыть Руду каждого вида"
+        },
+        "isHard": false,
+        "subTasks": [
+            {
+                "id": "14-1",
+                "name": {
+                    "en": "Coal Ore",
+                    "ru": "Угольная Руда"
+                }
+            },
+            {
+                "id": "14-2",
+                "name": {
+                    "en": "Iron Ore",
+                    "ru": "Железная Руда"
+                }
+            },
+            {
+                "id": "14-3",
+                "name": {
+                    "en": "Gold Ore",
+                    "ru": "Золотая Руда"
+                }
+            },
+            {
+                "id": "14-4",
+                "name": {
+                    "en": "Diamond Ore",
+                    "ru": "Алмазная Руда"
+                }
+            },
+            {
+                "id": "14-5",
+                "name": {
+                    "en": "Redstone Ore",
+                    "ru": "Красная Руда"
+                }
+            },
+            {
+                "id": "14-6",
+                "name": {
+                    "en": "Lapis Ore",
+                    "ru": "Лазуритовая Руда"
+                }
+            },
+            {
+                "id": "14-7",
+                "name": {
+                    "en": "Emerald Ore",
+                    "ru": "Изумрудная Руда"
+                }
+            },
+            {
+                "id": "14-8",
+                "name": {
+                    "en": "Copper Ore",
+                    "ru": "Медная Руда"
+                }
+            }
+        ]
+    },
+    {
+        "id": "15",
+        "name": {
+            "en": "Domesticate every mob that can be domesticated",
+            "ru": "Приручить каждого приручаемого моба"
+        },
+        "isHard": false,
+        "subTasks": [
+            {
+                "id": "15-1",
+                "name": {
+                    "en": "Camel",
+                    "ru": "Верблюд"
+                }
+            },
+            {
+                "id": "15-2",
+                "name": {
+                    "en": "Cat",
+                    "ru": "Кошка"
+                }
+            },
+            {
+                "id": "15-3",
+                "name": {
+                    "en": "Donkey",
+                    "ru": "Осёл"
+                }
+            },
+            {
+                "id": "15-4",
+                "name": {
+                    "en": "Horse",
+                    "ru": "Лошадь"
+                }
+            },
+            {
+                "id": "15-5",
+                "name": {
+                    "en": "Llama",
+                    "ru": "Лама"
+                }
+            },
+            {
+                "id": "15-6",
+                "name": {
+                    "en": "Mule",
+                    "ru": "Мул"
+                }
+            },
+            {
+                "id": "15-7",
+                "name": {
+                    "en": "Parrot",
+                    "ru": "Попугай"
+                }
+            },
+            {
+                "id": "15-8",
+                "name": {
+                    "en": "Wolf",
+                    "ru": "Волк"
+                }
+            },
+            {
+                "id": "15-9",
+                "name": {
+                    "en": "Skeleton Horse",
+                    "ru": "Лошадь-Скелет"
+                }
+            },
+            {
+                "id": "15-10",
+                "name": {
+                    "en": "Nautilus",
+                    "ru": "Наутилус"
+                }
+            }
+        ]
+    },
+    {
+        "id": "16",
+        "name": {
+            "en": "Kill the Wither",
+            "ru": "Убить Иссушителя"
+        },
+        "isHard": false
+    },
+    {
+        "id": "17",
+        "name": {
+            "en": "Kill the Warden",
+            "ru": "Убить Хранителя"
+        },
+        "isHard": false
+    },
+    {
+        "id": "18",
+        "name": {
+            "en": "Craft a Beacon and make a full pyramid",
+            "ru": "Скрафтить маяк и построить полную пирамиду"
+        },
+        "isHard": false
+    },
+    {
+        "id": "19",
+        "name": {
+            "en": "Respawn the Ender Dragon and kill it once again",
+            "ru": "Заного призвать Дракона Края и вновь убить его"
+        },
+        "isHard": false
+    },
+    {
+        "id": "20",
+        "name": {
+            "en": "Get all Advancements in the game",
+            "ru": "Получить все Достижения в игре"
+        },
+        "isHard": false
+    },
+    {
+        "id": "21",
+        "name": {
+            "en": "Collect all Music Discs in the game",
+            "ru": "Собрать все Пластинки в игре"
+        },
+        "isHard": false
+    },
+    {
+        "id": "22",
+        "name": {
+            "en": "Collect all Armor Trims in the game",
+            "ru": "Собрать все Кузнечные Шаблоны в игре"
+        },
+        "isHard": false
+    },
+    {
+        "id": "23",
+        "name": {
+            "en": "Enchant every piece of Netherite Armor and Tools with every enchantment possible",
+            "ru": "Зачаровать каждый элемент Незеритовой Брони и Инструментов всеми возможными зачарованиями"
+        },
+        "isHard": false
+    },
+    {
+        "id": "24",
+        "name": {
+            "en": "Enchant a Bow with every enchantment possible",
+            "ru": "Зачаровать Лук всеми возможными зачарованиями"
+        },
+        "isHard": false
+    }
+]

@@ -1,0 +1,66 @@
+---
+import type { Lang } from "@/lib/types";
+import type { CollectionCategory } from "@/lib/categories";
+import MetaLayout from "@/layouts/MetaLayout.astro";
+import Layout from "@/layouts/Layout.astro";
+import { getCollection } from "astro:content";
+import { ChallengeCounter } from "@/components/preact/ChallengeCounter";
+import { ActionList } from "@/components/preact/ActionList";
+import { t } from "@/i18n/translate";
+
+type Props = { lang: Lang; category: CollectionCategory };
+const { lang, category } = Astro.props;
+const collection = category.id;
+const collectionItems = await getCollection(category.contentCollection);
+const fancyCollectionName = t(lang, category.titleKey);
+---
+
+<MetaLayout
+    lang={lang}
+    title={`cheeklist.fun | ${fancyCollectionName}`}
+    description={t(lang, `${category.titleKey}PageDescription`)}
+>
+    <Layout lang={lang} collection={collection}>
+        <p slot="in-header-title">
+            {t(lang, "collectionLabel")} {fancyCollectionName}
+        </p>
+        <ChallengeCounter
+            slot="in-header"
+            client:load
+            total={collectionItems.length}
+            title={t(lang, "foundCount")}
+        />
+        <div class="items-container">
+            <ActionList
+                client:load
+                lang={lang}
+                type="collection"
+                collectibles={collectionItems}
+                itemsCategory={collection}
+            />
+        </div>
+    </Layout>
+</MetaLayout>
+
+<style lang="scss">
+    .items-container {
+        display: flex;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 35px;
+        max-width: 1525px;
+        margin-bottom: 40px;
+    }
+
+    @media screen and (max-width: 1120px) {
+        .items-container {
+            justify-content: center;
+        }
+    }
+
+    @media screen and (max-width: 768px) {
+        .items-container {
+            column-gap: 15px;
+        }
+    }
+</style>

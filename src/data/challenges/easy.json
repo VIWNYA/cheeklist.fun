@@ -1,0 +1,194 @@
+[
+    {
+        "id": "1",
+        "name": {
+            "en": "Craft a Crafting Table, Furnace and Chest",
+            "ru": "Скрафтить Верстак, Печь и Сундук"
+        },
+        "isHard": false
+    },
+    {
+        "id": "2",
+        "name": {
+            "en": "Build a house",
+            "ru": "Построить дом"
+        },
+        "isHard": false
+    },
+    {
+        "id": "3",
+        "name": {
+            "en": "Craft a full set of Iron Armor",
+            "ru": "Скрафтить полный комплект Железной Брони"
+        },
+        "isHard": false
+    },
+    {
+        "id": "4",
+        "name": {
+            "en": "Craft a full set of Iron Tools",
+            "ru": "Скрафтить полный комплект Железных Инструментов"
+        },
+        "isHard": false
+    },
+    {
+        "id": "5",
+        "name": {
+            "en": "Find a Village",
+            "ru": "Найти Деревню"
+        },
+        "isHard": false
+    },
+    {
+        "id": "6",
+        "name": {
+            "en": "Tame a Cat or a Wolf",
+            "ru": "Приручить Кошку или Волка"
+        },
+        "isHard": false
+    },
+    {
+        "id": "7",
+        "name": {
+            "en": "Craft a Bow and 64 Arrows",
+            "ru": "Скрафтить Лук и 64 Стрелы"
+        },
+        "isHard": false
+    },
+    {
+        "id": "8",
+        "name": {
+            "en": "Craft a Shield",
+            "ru": "Скрафтить Щит"
+        },
+        "isHard": false
+    },
+    {
+        "id": "9",
+        "name": {
+            "en": "Kill 10 monsters",
+            "ru": "Убить 10 монстров"
+        },
+        "isHard": false
+    },
+    {
+        "id": "10",
+        "name": {
+            "en": "Find and loot a Shipwreck",
+            "ru": "Найти и обыскать Затонувший Корабль"
+        },
+        "isHard": false
+    },
+    {
+        "id": "11",
+        "name": {
+            "en": "Find a Treasure Chest using a map from a Shipwreck",
+            "ru": "Найти Сундук с Сокровищами, используя карту с Затонувшего Корабля"
+        },
+        "isHard": false
+    },
+    {
+        "id": "12",
+        "name": {
+            "en": "Find Diamonds",
+            "ru": "Найти Алмазы"
+        },
+        "isHard": false
+    },
+    {
+        "id": "13",
+        "name": {
+            "en": "Craft any Diamond Item (Weapon, Tool or Armor)",
+            "ru": "Скрафтить любой Алмазный Предмет (Оружие, Инструмент или Броню)"
+        },
+        "isHard": false
+    },
+    {
+        "id": "14",
+        "name": {
+            "en": "Obtain some Obsidian",
+            "ru": "Заполучить немного Обсидиана"
+        },
+        "isHard": false
+    },
+    {
+        "id": "15",
+        "name": {
+            "en": "Build a Nether Portal",
+            "ru": "Построить Портал в Незер"
+        },
+        "isHard": false
+    },
+    {
+        "id": "16",
+        "name": {
+            "en": "Find and loot the Nether Fortress",
+            "ru": "Найти и обыскать Адскую Крепость"
+        },
+        "isHard": false
+    },
+    {
+        "id": "17",
+        "name": {
+            "en": "Find the Stronghold",
+            "ru": "Найти Крепость Края"
+        },
+        "isHard": false
+    },
+    {
+        "id": "18",
+        "name": {
+            "en": "Enchant your Armor",
+            "ru": "Зачаровать Броню"
+        },
+        "isHard": false
+    },
+    {
+        "id": "19",
+        "name": {
+            "en": "Kill the Ender Dragon",
+            "ru": "Убить Дракона Края"
+        },
+        "isHard": false
+    },
+    {
+        "id": "20",
+        "name": {
+            "en": "Kill the Wither",
+            "ru": "Убить Иссушителя"
+        },
+        "isHard": true
+    },
+    {
+        "id": "21",
+        "name": {
+            "en": "Enchant your Tools and Weapons",
+            "ru": "Зачаровать Инструменты и Оружие"
+        },
+        "isHard": true
+    },
+    {
+        "id": "22",
+        "name": {
+            "en": "Find and loot the Ancient City",
+            "ru": "Найти и обыскать Древний Город"
+        },
+        "isHard": true
+    },
+    {
+        "id": "23",
+        "name": {
+            "en": "Find and loot the End City",
+            "ru": "Найти и обыскать Город Края"
+        },
+        "isHard": true
+    },
+    {
+        "id": "24",
+        "name": {
+            "en": "Get the Elytra",
+            "ru": "Получить Элитры"
+        },
+        "isHard": true
+    }
+]

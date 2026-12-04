@@ -1,0 +1,108 @@
+---
+import { t } from "@/i18n/translate";
+import MetaLayout from "@/layouts/MetaLayout.astro";
+import Layout from "@/layouts/Layout.astro";
+
+import type { Lang } from "@/lib/types";
+type Props = { lang: Lang };
+const { lang } = Astro.props;
+---
+
+<MetaLayout
+    lang={lang}
+    title={`cheeklist.fun | ${t(lang, "aboutTitle")}`}
+    description={t(lang, "aboutPageDescription")}
+>
+    <Layout lang={lang}>
+        <p slot="in-header-title">cheeklist.fun</p>
+        <div class="container">
+            <p class="label">{t(lang, "aboutQuestion")}</p>
+            <div class="paragraph-container">
+                <p class="sub-paragraph">{t(lang, "aboutIntro")}</p>
+                <p class="sub-paragraph">{t(lang, "aboutMotivation")}</p>
+                <p class="sub-paragraph">{t(lang, "aboutPurpose")}</p>
+            </div>
+            <p class="label">{t(lang, "feedbackQuestion")}</p>
+            <p class="paragraph">
+                {t(lang, "feedbackIntro")}{" "}
+                <a
+                    class="link"
+                    href="mailto:viciousness.dev@gmail.com"
+                    target="_blank"
+                >
+                    viciousness.dev@gmail.com
+                </a>
+            </p>
+            <p class="label">{t(lang, "versionQuestion")}</p>
+            <p class="paragraph">{t(lang, "versionAnswer")}</p>
+            <p class="label">{t(lang, "fontQuestion")}</p>
+            <p class="paragraph">
+                Monocraft by{" "}
+                <a
+                    class="link"
+                    href="https://github.com/IdreesInc/Monocraft"
+                    target="_blank"
+                >
+                    IdreesInc
+                </a>
+                .
+            </p>
+            <p class="label">{t(lang, "disclaimerTitle")}</p>
+            <p class="paragraph">{t(lang, "disclaimer")}</p>
+        </div>
+    </Layout>
+</MetaLayout>
+
+<style lang="scss">
+    .container {
+        width: 80%;
+        padding-bottom: 20px;
+    }
+
+    .label {
+        font-size: 22px;
+        margin-bottom: 20px;
+    }
+
+    .paragraph-container {
+        margin-bottom: 30px;
+    }
+
+    .paragraph {
+        color: var(--secondary-text-color);
+        font-size: 18px;
+        line-height: 1.2;
+
+        &:not(:last-child) {
+            margin-bottom: 50px;
+        }
+    }
+
+    .sub-paragraph {
+        color: var(--secondary-text-color);
+        font-size: 18px;
+        line-height: 1.2;
+        margin-bottom: 10px;
+    }
+
+    .link {
+        color: var(--link-color);
+    }
+
+    @media screen and (max-width: 1410px) {
+        .container {
+            padding-top: 20px;
+        }
+    }
+
+    @media screen and (max-width: 1120px) {
+        .label {
+            font-size: 18px;
+        }
+
+        .paragraph,
+        .sub-paragraph {
+            font-size: 14px;
+        }
+    }
+</style>

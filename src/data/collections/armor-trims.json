@@ -1,0 +1,218 @@
+[
+    {
+        "id": "1",
+        "name": {
+            "en": "Sentry",
+            "ru": "Страж"
+        },
+        "hint": {
+            "en": "Can be found in chest in Pillager Outpost with 25% chance",
+            "ru": "Можно найти в сундуке в Аванпосте Разбойников с шансом 25%"
+        },
+        "imageUrl": "/images/armor-trims/sentry.webp"
+    },
+    {
+        "id": "2",
+        "name": {
+            "en": "Vex",
+            "ru": "Вредина"
+        },
+        "hint": {
+            "en": "Can be found in chest in Woodland Mansion with 50% chance",
+            "ru": "Можно найти в сундуке в Лесном Особняке с шансом 50%"
+        },
+        "imageUrl": "/images/armor-trims/vex.webp"
+    },
+    {
+        "id": "3",
+        "name": {
+            "en": "Wild",
+            "ru": "Дебри"
+        },
+        "hint": {
+            "en": "Can be found in chest in Jungle Pyramid with 33.3% chance",
+            "ru": "Можно найти в сундуке в Храме в джунглях с шансом 33.3%"
+        },
+        "imageUrl": "/images/armor-trims/wild.webp"
+    },
+    {
+        "id": "4",
+        "name": {
+            "en": "Coast",
+            "ru": "Берег"
+        },
+        "hint": {
+            "en": "Can be found in chest in shipwreck with 16.7% chance",
+            "ru": "Можно найти в сундуке в затонувшем корабле с шансом 16.7%"
+        },
+        "imageUrl": "/images/armor-trims/coast.webp"
+    },
+    {
+        "id": "5",
+        "name": {
+            "en": "Dune",
+            "ru": "Дюна"
+        },
+        "hint": {
+            "en": "Can be found in chest in Desert Pyramid with 14.3% chance",
+            "ru": "Можно найти в сундуке в Пустынном Храме с шансом 14.3%"
+        },
+        "imageUrl": "/images/armor-trims/dune.webp"
+    },
+    {
+        "id": "6",
+        "name": {
+            "en": "Wayfinder",
+            "ru": "Искатель"
+        },
+        "hint": {
+            "en": "Can be found in Trail Ruins by using brush on suspicious gravel with 8.3% chance",
+            "ru": "Можно найти в Руинах Троп (Trail Ruins), использовав кисть на подозрительном гравии с шансом 8.3%"
+        },
+        "imageUrl": "/images/armor-trims/wayfinder.webp"
+    },
+    {
+        "id": "7",
+        "name": {
+            "en": "Raiser",
+            "ru": "Собиратель"
+        },
+        "hint": {
+            "en": "Can be found in Trail Ruins by using brush on suspicious gravel with 8.3% chance",
+            "ru": "Можно найти в Руинах Троп (Trail Ruins), использовав кисть на подозрительном гравии с шансом 8.3%"
+        },
+        "imageUrl": "/images/armor-trims/raiser.webp"
+    },
+    {
+        "id": "8",
+        "name": {
+            "en": "Shaper",
+            "ru": "Скульптор"
+        },
+        "hint": {
+            "en": "Can be found in Trail Ruins by using brush on suspicious gravel with 8.3% chance",
+            "ru": "Можно найти в Руинах Троп (Trail Ruins), использовав кисть на подозрительном гравии с шансом 8.3%"
+        },
+        "imageUrl": "/images/armor-trims/shaper.webp"
+    },
+    {
+        "id": "9",
+        "name": {
+            "en": "Host",
+            "ru": "Вождь"
+        },
+        "hint": {
+            "en": "Can be found in Trail Ruins by using brush on suspicious gravel with 8.3% chance",
+            "ru": "Можно найти в Руинах Троп (Trail Ruins), использовав кисть на подозрительном гравии с шансом 8.3%"
+        },
+        "imageUrl": "/images/armor-trims/host.webp"
+    },
+    {
+        "id": "10",
+        "name": {
+            "en": "Ward",
+            "ru": "Хранитель"
+        },
+        "hint": {
+            "en": "Can be found in chest in Ancient City with 5% chance",
+            "ru": "Можно найти в сундуке в Древнем Городе с шансом 5%"
+        },
+        "imageUrl": "/images/armor-trims/ward.webp"
+    },
+    {
+        "id": "11",
+        "name": {
+            "en": "Silence",
+            "ru": "Тишина"
+        },
+        "hint": {
+            "en": "Can be found in chest in Ancient City with 1.2% chance",
+            "ru": "Можно найти в сундуке в Древнем Городе с шансом 25%"
+        },
+        "imageUrl": "/images/armor-trims/silence.webp"
+    },
+    {
+        "id": "12",
+        "name": {
+            "en": "Tide",
+            "ru": "Прилив"
+        },
+        "hint": {
+            "en": "Can be dropped by Elder Guardian upon death with 20% chance. Note: \"Looting\" doesn't affect this percentage",
+            "ru": "С шансом 20% выпадает после смерти Древнего Стража. Замечание: \"Добыча\" не влияет на шанс выпадения"
+        },
+        "imageUrl": "/images/armor-trims/tide.webp"
+    },
+    {
+        "id": "13",
+        "name": {
+            "en": "Snout",
+            "ru": "Рыло"
+        },
+        "hint": {
+            "en": "Can be found in chest in Bastion with 8.3% chance",
+            "ru": "Можно найти в сундуке в Бастионе с шансом 8.3%"
+        },
+        "imageUrl": "/images/armor-trims/snout.webp"
+    },
+    {
+        "id": "14",
+        "name": {
+            "en": "Rib",
+            "ru": "Ребро"
+        },
+        "hint": {
+            "en": "Can be found in chest in Nether Fortress with 6.7% chance",
+            "ru": "Можно найти в сундуке в Адской Крепости с шансом 6.7%"
+        },
+        "imageUrl": "/images/armor-trims/rib.webp"
+    },
+    {
+        "id": "15",
+        "name": {
+            "en": "Eye",
+            "ru": "Око"
+        },
+        "hint": {
+            "en": "Can be found in chest in Stronghold. Hallways chest: 10% chance. Library chest: 100% chance",
+            "ru": "Можно найти в сундуке Крепости Края. Сундуки в коридорах: шанс 10%. Сундуки в библиотеке: шанс 100%"
+        },
+        "imageUrl": "/images/armor-trims/eye.webp"
+    },
+    {
+        "id": "16",
+        "name": {
+            "en": "Spire",
+            "ru": "Шпиль"
+        },
+        "hint": {
+            "en": "Can be found in chest in End City with 6.7% chance",
+            "ru": "Можно найти в сундуке в Городе Края с шансом 6.7%"
+        },
+        "imageUrl": "/images/armor-trims/spire.webp"
+    },
+    {
+        "id": "17",
+        "name": {
+            "en": "Flow",
+            "ru": "Поток"
+        },
+        "hint": {
+            "en": "Can be obtained from Ominous Vault in Trial Chambers with 22.5% chance",
+            "ru": "Можно получить из Зловещего Хранилища в Камерах Испытаний (Trial Chambers) с шансом 22.5%"
+        },
+        "imageUrl": "/images/armor-trims/flow.webp"
+    },
+    {
+        "id": "18",
+        "name": {
+            "en": "Bolt",
+            "ru": "Ось"
+        },
+        "hint": {
+            "en": "Can be obtained from Vault in Trial Chambers with 6.3% chance",
+            "ru": "Можно получить из Хранилища в Камерах Испытаний (Trial Chambers) с шансом 6.3%"
+        },
+        "imageUrl": "/images/armor-trims/bolt.webp"
+    }
+]

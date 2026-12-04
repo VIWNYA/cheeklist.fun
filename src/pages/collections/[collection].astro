@@ -1,0 +1,16 @@
+---
+import type { GetStaticPaths, InferGetStaticPropsType } from "astro";
+import CollectionPage from "@/components/pages/CollectionPage.astro";
+import { collections } from "@/lib/categories";
+
+export const getStaticPaths = (() =>
+    collections.map((category) => ({
+        params: { collection: category.id },
+        props: { category }
+    }))) satisfies GetStaticPaths;
+
+type Props = InferGetStaticPropsType<typeof getStaticPaths>;
+const { category } = Astro.props;
+---
+
+<CollectionPage lang="en" category={category} />

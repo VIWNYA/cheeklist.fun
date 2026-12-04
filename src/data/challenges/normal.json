@@ -1,0 +1,210 @@
+[
+    {
+        "id": "1",
+        "name": {
+            "en": "Build a house",
+            "ru": "Построить дом"
+        },
+        "isHard": false
+    },
+    {
+        "id": "2",
+        "name": {
+            "en": "Find Diamonds",
+            "ru": "Найти Алмазы"
+        },
+        "isHard": false
+    },
+    {
+        "id": "3",
+        "name": {
+            "en": "Craft a full set of Diamond Armor",
+            "ru": "Скрафтить польный комплект Алмазной Брони"
+        },
+        "isHard": false
+    },
+    {
+        "id": "4",
+        "name": {
+            "en": "Craft a full set of Diamond Tools",
+            "ru": "Скрафтить польный комплект Алмазных Инструментов"
+        },
+        "isHard": false
+    },
+    {
+        "id": "5",
+        "name": {
+            "en": "Build a Nether Portal",
+            "ru": "Построить портал в Незер"
+        },
+        "isHard": false
+    },
+    {
+        "id": "6",
+        "name": {
+            "en": "Find and loot the Nether Fortress",
+            "ru": "Найти и обыскать Адскую Крепость"
+        },
+        "isHard": false
+    },
+    {
+        "id": "7",
+        "name": {
+            "en": "Craft a Brewing Stand",
+            "ru": "Скрафтить Зельеварку"
+        },
+        "isHard": false
+    },
+    {
+        "id": "8",
+        "name": {
+            "en": "Tame a Horse",
+            "ru": "Приручить Лошадь"
+        },
+        "isHard": false
+    },
+    {
+        "id": "9",
+        "name": {
+            "en": "Build any Auto-Farm (e.g. Sugarcane)",
+            "ru": "Построить любую Автоматическую Ферму (например, Тростника)"
+        },
+        "isHard": false
+    },
+    {
+        "id": "10",
+        "name": {
+            "en": "Build XP Farm",
+            "ru": "Построить ферму опыта"
+        },
+        "isHard": false
+    },
+    {
+        "id": "11",
+        "name": {
+            "en": "Find the Stronghold",
+            "ru": "Найти Крепость Края"
+        },
+        "isHard": false
+    },
+    {
+        "id": "12",
+        "name": {
+            "en": "Enchant your Tools and Armor",
+            "ru": "Зачаровать Инструменты и Броню"
+        },
+        "isHard": false
+    },
+    {
+        "id": "13",
+        "name": {
+            "en": "Craft and enchant a Bow",
+            "ru": "Скрафтить и зачаровать Лук"
+        },
+        "isHard": false
+    },
+    {
+        "id": "14",
+        "name": {
+            "en": "Find and loot the Ocean Monument",
+            "ru": "Найти и обыскать Подводную Крепость"
+        },
+        "isHard": false
+    },
+    {
+        "id": "15",
+        "name": {
+            "en": "Find and loot the Pillager Outpost",
+            "ru": "Найти и обыскать Аванпост Разбойников"
+        },
+        "isHard": false
+    },
+    {
+        "id": "16",
+        "name": {
+            "en": "Complete a Raid",
+            "ru": "Завершить Рейд"
+        },
+        "isHard": false
+    },
+    {
+        "id": "17",
+        "name": {
+            "en": "Find and loot the Ancient City",
+            "ru": "Найти и обыскать Древний Город"
+        },
+        "isHard": false
+    },
+    {
+        "id": "18",
+        "name": {
+            "en": "Craft a Beacon",
+            "ru": "Скрафтить Маяк"
+        },
+        "isHard": false
+    },
+    {
+        "id": "19",
+        "name": {
+            "en": "Kill the Wither",
+            "ru": "Убить Иссушителя"
+        },
+        "isHard": false
+    },
+    {
+        "id": "20",
+        "name": {
+            "en": "Kill the Ender Dragon",
+            "ru": "Убить Дракона Края"
+        },
+        "isHard": false
+    },
+    {
+        "id": "21",
+        "name": {
+            "en": "Get and enchant the Elytra",
+            "ru": "Получить и зачаровать Элитры"
+        },
+        "isHard": false
+    },
+    {
+        "id": "22",
+        "name": {
+            "en": "Kill the Warden",
+            "ru": "Убить Хранителя"
+        },
+        "isHard": true
+    },
+    {
+        "id": "23",
+        "name": {
+            "en": "Find and loot the Bastion",
+            "ru": "Найти и обыскать Бастион"
+        },
+        "isHard": true
+    },
+    {
+        "id": "24",
+        "name": {
+            "en": "Get Netherite",
+            "ru": "Получить Незерит"
+        },
+        "isHard": true
+    },
+    {
+        "id": "25",
+        "name": {
+            "en": "Find and loot the Woodland Mansion",
+            "ru": "Найти и обыскать Лесной Особняк"
+        },
+        "isHard": true
+    },
+    {
+        "id": "26",
+        "name": {
+            "en": "Beat the Trial Chambers",
+            "ru": "Пройти Камеры Испытаний (Trial Chambers)"
+        },
+        "isHard": true
+    }
+]

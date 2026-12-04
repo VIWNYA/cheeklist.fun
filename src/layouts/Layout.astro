@@ -1,0 +1,444 @@
+---
+import type { Lang } from "@/lib/types";
+import {
+    difficulties,
+    collections,
+    type DifficultyName,
+    type CollectionName
+} from "@/lib/categories";
+import { Image } from "astro:assets";
+import MinecraftLogo from "@/assets/svg/grass-block.svg";
+import { formatDate } from "@/lib/utils";
+import { lastUpdate } from "@/lib/constants";
+import { t } from "@/i18n/translate";
+import { ThemeSwitch } from "@/components/preact/ThemeSwitch";
+import { LanguageSwitch } from "@/components/preact/LanguageSwitch";
+import { getRelativeLocaleUrl } from "astro:i18n";
+import "@/styles/reset.css";
+import "@/styles/global.css";
+
+type Props = {
+    lang: Lang;
+    difficulty?: DifficultyName;
+    collection?: CollectionName;
+};
+
+const { lang, difficulty, collection } = Astro.props;
+---
+
+<aside class="sidebar">
+    <div class="sidebar-container">
+        <div class="sidebar-content">
+            <div class="upper-menu">
+                <div class="logo-container">
+                    <Image class="logo" src={MinecraftLogo} alt="grass block" />
+                    <h1 class="title">cheeklist.fun</h1>
+                </div>
+            </div>
+            <nav class="menu">
+                <div class="menu-upper">
+                    <div class="nav-group">
+                        <p class="nav-title">{t(lang, "difficulty")}</p>
+                        {difficulties.map((category) => (
+                            <a
+                                class:list={[
+                                    "nav-link",
+                                    {
+                                        "nav-link--current":
+                                            category.id === difficulty
+                                    }
+                                ]}
+                                href={getRelativeLocaleUrl(lang, category.id)}
+                            >
+                                {t(lang, category.titleKey)}
+                                {category.id === difficulty &&
+                                    ` (${t(lang, "current")})`}
+                            </a>
+                        ))}
+                    </div>
+                    <div class="nav-group">
+                        <p class="nav-title">{t(lang, "collections")}</p>
+                        {collections.map((category) => (
+                            <a
+                                class:list={[
+                                    "nav-link",
+                                    {
+                                        "nav-link--current":
+                                            category.id === collection
+                                    }
+                                ]}
+                                href={getRelativeLocaleUrl(
+                                    lang,
+                                    `collections/${category.id}`
+                                )}
+                            >
+                                {t(lang, category.titleKey)}
+                            </a>
+                        ))}
+                    </div>
+                </div>
+            </nav>
+            <div class="menu-bottom">
+                <div class="nav-group">
+                    <a
+                        class="nav-link bottom-link"
+                        href={getRelativeLocaleUrl(lang, "about")}
+                    >
+                        {t(lang, "about")}
+                    </a>
+                    <a
+                        class="nav-link bottom-link"
+                        href={getRelativeLocaleUrl(lang, "changelog")}
+                    >
+                        {t(lang, "changelog")}
+                    </a>
+                    <a
+                        class="nav-link bottom-link"
+                        href={getRelativeLocaleUrl(lang, "privacy-policy")}
+                    >
+                        {t(lang, "privacyTitle")}
+                    </a>
+                    <div class="info">
+                        <p>
+                            {t(lang, "lastUpdate")}:{" "}
+                            {formatDate(lastUpdate, lang)}
+                        </p>
+                        <p>
+                            {t(lang, "devBy")}:{" "}
+                            <a
+                                class="info-link"
+                                href="https://github.com/VIWNYA"
+                                target="_blank"
+                            >
+                                VIWNYA
+                            </a>
+                        </p>
+                        <p>
+                            {t(lang, "sourceCode")}{" "}
+                            <a
+                                class="info-link"
+                                href="https://github.com/VIWNYA/cheeklist.fun"
+                                target="_blank"
+                            >
+                                github
+                            </a>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="separator" />
+        <div class="burger-menu">
+            <div class="menu-line"></div>
+            <div class="menu-line"></div>
+            <div class="menu-line"></div>
+        </div>
+    </div>
+</aside>
+<main class="main">
+    <div class="bg-image"></div>
+    <div class="main-container">
+        <header class="header">
+            <div class="upper-header">
+                <div class="header-title">
+                    <slot name="in-header-title" />
+                </div>
+                <div class="settings">
+                    <ThemeSwitch client:load />
+                    <LanguageSwitch client:load />
+                </div>
+            </div>
+            <div class="bottom-header">
+                <slot name="in-header" />
+            </div>
+        </header>
+        <slot />
+    </div>
+</main>
+
+<script>
+    const sidebar = document.querySelector(".sidebar");
+    const burgerMenu = document.querySelector(".burger-menu");
+    const overlay = document.querySelector(".main");
+
+    if (sidebar && burgerMenu && overlay) {
+        burgerMenu.addEventListener("click", () => {
+            sidebar.classList.toggle("active");
+        });
+
+        overlay.addEventListener("click", () => {
+            if (sidebar.classList.contains("active")) {
+                sidebar.classList.remove("active");
+            }
+        });
+    }
+</script>
+
+<style lang="scss">
+    .sidebar {
+        display: flex;
+        width: 250px;
+        min-height: 100vh;
+        position: fixed;
+        inset: 0;
+        border-right: 2px solid var(--border-color);
+        background-color: var(--bg-color);
+        z-index: 99;
+        transition: transform 0.2s ease;
+
+        &.active {
+            transform: translateX(0);
+        }
+    }
+
+    .sidebar-container {
+        display: flex;
+    }
+
+    .sidebar-content {
+        width: 250px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        height: 100%;
+    }
+
+    .upper-menu {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 30px;
+        padding: 20px 15px 0 15px;
+    }
+
+    .separator {
+        display: none;
+        height: 100%;
+        width: 2px;
+        background-color: var(--border-color);
+    }
+
+    .burger-menu {
+        display: none;
+        flex-direction: column;
+        gap: 6px;
+        height: fit-content;
+        padding: 25px 15px;
+        cursor: pointer;
+    }
+
+    .menu-line {
+        width: 35px;
+        height: 3px;
+        background-color: var(--arrow-color);
+    }
+
+    .logo-container {
+        width: fit-content;
+        display: flex;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .logo {
+        height: 43.8px;
+        width: 40px;
+    }
+
+    .title {
+        width: min-content;
+        font-size: 18px;
+        text-align: center;
+    }
+
+    .menu {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        height: calc(100% - 130px);
+    }
+
+    .menu-bottom {
+        margin-bottom: 10px;
+        padding-top: 25px;
+    }
+
+    .nav-group {
+        display: flex;
+        flex-direction: column;
+
+        &:not(:last-child) {
+            margin-bottom: 30px;
+        }
+    }
+
+    .nav-title {
+        font-size: 16px;
+        font-weight: 600;
+        margin-bottom: 10px;
+        padding: 0 15px 0;
+    }
+
+    .nav-link {
+        font-size: 15px;
+        padding: 15px 15px 15px 30px;
+        text-decoration: none;
+        color: var(--secondary-text-color);
+        transition: background-color 0.2s ease;
+
+        &--current {
+            color: var(--text-color);
+        }
+
+        &:hover {
+            background-color: var(--bg-color-hover);
+        }
+    }
+
+    .bottom-link {
+        padding-left: 15px;
+    }
+
+    .info {
+        padding: 15px;
+        font-size: 12px;
+        font-weight: 300;
+        line-height: 1.1;
+
+        & > :not(:last-child) {
+            margin-bottom: 10px;
+        }
+    }
+
+    .info-link {
+        color: var(--link-color);
+    }
+
+    .main {
+        position: relative;
+        margin-left: 250px;
+    }
+
+    .bg-image {
+        position: absolute;
+        top: 0;
+        left: -250px;
+        width: 100vw;
+        height: 140px;
+        background: left top/cover url("/src/assets/images/bg.webp") repeat-x;
+    }
+
+    .main-container {
+        padding: 139px 40px 0;
+    }
+
+    .header {
+        padding: 30px 0 20px;
+    }
+
+    .upper-header {
+        display: flex;
+        justify-content: space-between;
+    }
+
+    .header-title {
+        font-size: 24px;
+        margin-bottom: 20px;
+    }
+
+    .settings {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        height: fit-content;
+    }
+
+    @media screen and (max-width: 1410px) {
+        .sidebar {
+            width: 317px;
+            transform: translateX(-252px);
+        }
+
+        .separator {
+            display: block;
+        }
+
+        .burger-menu {
+            display: flex;
+        }
+
+        .main {
+            width: calc(100% - 65px);
+            margin-left: 65px;
+        }
+
+        .bg-image {
+            left: -65px;
+        }
+
+        .header-title {
+            font-size: 24px;
+            line-height: 1.4;
+        }
+    }
+
+    @media screen and (max-width: 1120px) {
+        .sidebar {
+            width: 345px;
+            transform: translateX(-279px);
+        }
+
+        .main {
+            width: calc(100% - 65px);
+            margin-left: 65px;
+        }
+
+        .sidebar-content {
+            width: 277px;
+        }
+
+        .upper-menu {
+            margin-bottom: 25px;
+        }
+
+        .upper-header {
+            flex-direction: column;
+            margin-bottom: 10px;
+        }
+
+        .logo {
+            height: 50px;
+        }
+
+        .title {
+            font-size: 20px;
+        }
+
+        .nav-link {
+            font-size: 17px;
+        }
+
+        .nav-group {
+            &:not(:last-child) {
+                margin-bottom: 15px;
+            }
+        }
+
+        .header {
+            padding: 15px 0 0;
+        }
+
+        .header-title {
+            font-size: 22px;
+        }
+
+        .bg-image {
+            height: 80px;
+            left: -51px;
+        }
+
+        .main-container {
+            padding: 80px 20px 0;
+        }
+    }
+</style>

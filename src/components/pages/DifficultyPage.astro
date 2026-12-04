@@ -1,0 +1,57 @@
+---
+import type { Lang } from "@/lib/types";
+import type { DifficultyCategory } from "@/lib/categories";
+import MetaLayout from "@/layouts/MetaLayout.astro";
+import Layout from "@/layouts/Layout.astro";
+import { getCollection } from "astro:content";
+import { ChallengeCounter } from "@/components/preact/ChallengeCounter";
+import { ActionList } from "@/components/preact/ActionList";
+import { t } from "@/i18n/translate";
+import { capitalize } from "@/lib/utils";
+type Props = { lang: Lang; category: DifficultyCategory };
+const { lang, category } = Astro.props;
+const difficulty = category.id;
+const challenges = await getCollection(category.contentCollection);
+const pageTitle =
+    lang === "en" ? capitalize(difficulty) : t(lang, category.titleKey);
+---
+
+<MetaLayout
+    lang={lang}
+    title={`cheeklist.fun | ${pageTitle}`}
+    description={t(lang, `${category.titleKey}PageDescription`)}
+>
+    <Layout lang={lang} difficulty={difficulty}>
+        <p slot="in-header-title">
+            Minecraft Checklist Challenge ({t(lang, "difficultyLabel")}{" "}
+            <span style={{ color: category.color }}>
+                {lang === "en"
+                    ? difficulty
+                    : t(lang, category.titleKey).toLowerCase()}
+            </span>
+            )
+        </p>
+        <ChallengeCounter
+            slot="in-header"
+            client:load
+            total={challenges.length}
+            title={t(lang, "completed")}
+        />
+        <div class="items-container">
+            <ActionList
+                client:load
+                lang={lang}
+                type="challenges"
+                challenges={challenges}
+                itemsCategory={difficulty}
+            />
+        </div>
+    </Layout>
+</MetaLayout>
+
+<style lang="scss">
+    .items-container {
+        width: 100%;
+        margin-bottom: 40px;
+    }
+</style>

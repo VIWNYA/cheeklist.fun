@@ -1,0 +1,51 @@
+.container {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px;
+    border: 2px solid var(--border-color);
+    border-radius: 10px;
+    transition: border-color 0.2s ease;
+    user-select: none;
+    cursor: pointer;
+
+    &:hover {
+        border-color: var(--border-color-hover);
+    }
+
+    &:not(:last-child) {
+        margin-bottom: 15px;
+    }
+}
+
+.checkbox {
+    width: 16px;
+    height: 16px;
+    flex-shrink: 0;
+    cursor: pointer;
+}
+
+.text,
+.strikedText {
+    font-size: 16px;
+    line-height: 1.2;
+}
+
+.strikedText {
+    color: #737373;
+}
+
+input[type="checkbox"] {
+    accent-color: #6fae46;
+}
+
+@media screen and (max-width: 1120px) {
+    .container {
+        width: 100% !important;
+    }
+
+    .text,
+    .strikedText {
+        font-size: 20px;
+    }
+}

@@ -1,0 +1,74 @@
+---
+type Props = {
+    href: string;
+    title: string;
+    description: string;
+    borderColor: string;
+};
+
+const { href, title, description, borderColor } = Astro.props;
+---
+
+<a
+    class="container"
+    style={{
+        border: `2px solid ${borderColor}`
+    }}
+    href={href}
+>
+    <div class="info">
+        <h2 class="title">{title}</h2>
+        <p class="description">{description}</p>
+    </div>
+</a>
+
+<style lang="scss">
+    .container {
+        width: 100%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 24px;
+        padding: 30px 24px;
+        border-radius: 16px;
+        text-decoration: none;
+        box-shadow: 1px 0px 25px -3px rgba(34, 60, 80, 0.3);
+        transition: transform 0.2s ease;
+
+        &:hover {
+            transform: scale(1.015);
+        }
+    }
+
+    .info {
+        flex-grow: 1;
+    }
+
+    .title {
+        color: var(--text-color);
+        font-size: 20px;
+        line-height: 1.2;
+        margin-bottom: 8px;
+    }
+
+    .description {
+        color: #737373;
+        font-size: 14px;
+        line-height: 1.2;
+    }
+
+    @media screen and (max-width: 1120px) {
+        .container {
+            padding: 24px 18px;
+        }
+
+        .title {
+            font-size: 14px;
+            margin-bottom: 4px;
+        }
+
+        .description {
+            font-size: 12px;
+        }
+    }
+</style>

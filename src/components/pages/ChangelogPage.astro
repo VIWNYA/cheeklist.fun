@@ -1,0 +1,112 @@
+---
+import { t } from "@/i18n/translate";
+import MetaLayout from "@/layouts/MetaLayout.astro";
+import Layout from "@/layouts/Layout.astro";
+import { getCollection } from "astro:content";
+import { formatDate } from "@/lib/utils";
+
+const updates = await getCollection("changelogCollection");
+
+import type { Lang } from "@/lib/types";
+type Props = { lang: Lang };
+const { lang } = Astro.props;
+---
+
+<MetaLayout
+    lang={lang}
+    title={`cheeklist.fun | ${t(lang, "changelog")}`}
+    description={t(lang, "changelogPageDescription")}
+>
+    <Layout lang={lang}>
+        <p slot="in-header-title">{t(lang, "changelog")}</p>
+        <div class="items-container">
+            {updates.reverse().map((update, index) => (
+                <>
+                    <div class="update">
+                        <h2 class="title">{update.data.title[lang]}</h2>
+                        <p class="date">
+                            {t(lang, "dated")}{" "}
+                            {formatDate(update.data.date, lang)}
+                        </p>
+                        <p class="list-title">{t(lang, "features")}</p>
+                        <ul class="features">
+                            {update.data.features[lang].map((feature) => (
+                                <li class="feature">- {feature}</li>
+                            ))}
+                        </ul>
+                    </div>
+                    {index !== updates.length - 1 && <div class="divider" />}
+                </>
+            ))}
+        </div>
+    </Layout>
+</MetaLayout>
+
+<style lang="scss">
+    .items-container {
+        max-width: 770px;
+        margin-bottom: 50px;
+    }
+
+    .update {
+        &:not(:last-child) {
+            margin-bottom: 50px;
+        }
+    }
+
+    .title {
+        font-size: 20px;
+        margin-bottom: 10px;
+    }
+
+    .date {
+        font-size: 14px;
+        margin-bottom: 20px;
+        color: var(--secondary-text-color);
+    }
+
+    .list-title {
+        font-size: 18px;
+        margin-bottom: 15px;
+    }
+
+    .feature {
+        font-size: 16px;
+        line-height: 1.5;
+
+        &:not(:last-child) {
+            margin-bottom: 10px;
+        }
+    }
+
+    .divider {
+        width: 300px;
+        height: 2px;
+        background-color: #737373;
+        margin-bottom: 50px;
+    }
+
+    @media screen and (max-width: 1410px) {
+        .items-container {
+            margin-top: 20px;
+        }
+    }
+
+    @media screen and (max-width: 1120px) {
+        .title {
+            font-size: 19px;
+        }
+
+        .date {
+            font-size: 12px;
+        }
+
+        .list-title {
+            font-size: 16px;
+        }
+
+        .feature {
+            font-size: 13px;
+        }
+    }
+</style>

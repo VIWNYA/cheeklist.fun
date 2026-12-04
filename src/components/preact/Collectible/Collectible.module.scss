@@ -1,0 +1,91 @@
+.container {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    width: 175px;
+    height: 275px;
+    padding: 20px 15px;
+    border: 2px solid var(--border-color);
+    border-radius: 10px;
+    transition: border-color 0.2s ease;
+    user-select: none;
+    cursor: pointer;
+    &:hover {
+        border-color: var(--border-color-hover);
+    }
+}
+.image {
+    width: 110px;
+}
+.status {
+    text-align: center;
+    line-height: 1.1;
+}
+.greenText {
+    display: block;
+    color: #6fae46;
+}
+.redText {
+    display: block;
+    color: #ff6467;
+}
+.name {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 36px;
+}
+.text,
+.strikedText {
+    font-size: 18px;
+    text-align: center;
+}
+.strikedText {
+    color: #737373;
+}
+.hint {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 20px;
+    height: 20px;
+    border: 1px solid var(--border-color);
+    border-radius: 50%;
+    padding: 11px;
+    &:hover {
+        & .hintTextContainer {
+            visibility: visible;
+            opacity: 1;
+            transition:
+                opacity 0.2s ease,
+                visibility 0s linear 0s;
+        }
+    }
+}
+.hintMarker {
+    transform: translateX(1px);
+}
+.hintTextContainer {
+    position: absolute;
+    visibility: hidden;
+    opacity: 0;
+    bottom: 150%;
+    left: 50%;
+    width: 200px;
+    padding: 10px;
+    background-color: var(--bg-color-secondary);
+    border: 1px solid var(--border-color);
+    border-radius: 5px;
+    transform: translateX(-50%);
+    transition:
+        opacity 0.2s ease 0.2s,
+        visibility 0s linear 0.4s;
+    cursor: default;
+}
+.hintText {
+    font-size: 12px;
+    text-align: center;
+    line-height: 1.2;
+}

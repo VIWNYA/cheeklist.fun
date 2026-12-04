@@ -1,0 +1,16 @@
+---
+import type { GetStaticPaths, InferGetStaticPropsType } from "astro";
+import DifficultyPage from "@/components/pages/DifficultyPage.astro";
+import { difficulties } from "@/lib/categories";
+
+export const getStaticPaths = (() =>
+    difficulties.map((category) => ({
+        params: { difficulty: category.id },
+        props: { category }
+    }))) satisfies GetStaticPaths;
+
+type Props = InferGetStaticPropsType<typeof getStaticPaths>;
+const { category } = Astro.props;
+---
+
+<DifficultyPage lang="ru" category={category} />
